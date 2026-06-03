@@ -1,16 +1,20 @@
+import React from 'react';
 import { AuthProvider } from './context/AuthContext';
-import { LanguageProvider } from './context/LanguageContext';
+import { AppDataProvider } from './context/AppDataContext';
+import { ToastProvider } from './context/ToastContext';
 import { AppRoutes } from './routes/AppRoutes';
 
 function App() {
   return (
-    <LanguageProvider>
+    <ToastProvider>
       <AuthProvider>
-        <div className="min-h-screen w-full overflow-x-hidden bg-slate-50 text-slate-900 font-sans">
-          <AppRoutes />
-        </div>
+        <AppDataProvider>
+          <div className="min-h-screen w-full bg-slate-50 text-slate-800 font-sans antialiased overflow-x-hidden print:bg-white print:text-black">
+            <AppRoutes />
+          </div>
+        </AppDataProvider>
       </AuthProvider>
-    </LanguageProvider>
+    </ToastProvider>
   );
 }
 

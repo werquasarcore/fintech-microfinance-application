@@ -25,7 +25,7 @@ export default function Auth() {
         setError('Please fill in all fields');
         return;
       }
-      if (formData.username !== 'demo' || formData.password !== 'demo123') {
+      if (formData.username !== 'padma' || formData.password !== 'padma@26') {
         setError('Invalid username or password. (Hint: demo / demo123)');
         setIsLogin(false); // Requirements: If username does not exist, show message and move focus to Sign Up
         return;
